@@ -1,27 +1,12 @@
-# WorkSpaces
+# MXC-LatticeOS (legacy WorkSpaces prototype)
 
-![10546376.png](https://ooo.0o0.ooo/2017/03/31/58dd40566b224.png)
+This repository is a legacy Electron/Vue workspace and Docker Compose GUI fork. It is not the canonical CIN Lattice runtime or an operating system implementation.
 
-> A Vue.js project
+## Integration status
 
-## Build Setup
+- Kept independent from CIN-Core, Eve, and Oracle/STARFIELD.
+- No identity, memory, device enrollment, authorization, or CoreMesh interfaces are present.
+- The Electron 1.6.2 / Vue 2.2 / Node 4-era dependency stack is obsolete and must not be exposed to untrusted networks or used to handle secrets.
+- The explicit Electron web-security disabling override was removed from `main.js`; this does not modernize the old Electron runtime.
 
-``` bash
-# install dependencies
-npm install
-
-# serve with hot reload at localhost:8080
-npm run dev
-
-# build for production with minification
-npm run build
-
-# build for production and view the bundle analyzer report
-npm run build --report
-```
-
-For detailed explanation on how things work, checkout the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
-
-* [VUE Material](https://vuematerial.github.io/)
-* [Docker Compose UI](https://github.com/francescou/docker-compose-ui)
-* [Simple Docker UI](https://github.com/felixgborrego/simple-docker-ui)
+Treat this repository as historical UI reference material until it is ported to a supported Electron release, its dependencies are upgraded, and its process/renderer boundary is reviewed.
