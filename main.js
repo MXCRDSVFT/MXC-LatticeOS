@@ -17,9 +17,6 @@ function createWindow () {
     width: 800,
     height: 600,
     icon: 'static/logo.png',
-    'web-preferences': {
-      'web-security': false
-    }
   })
 
   mainWindow.setMenu(null)
